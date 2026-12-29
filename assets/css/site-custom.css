@@ -643,23 +643,6 @@
 	max-width: min(100%, 38.75rem);
 }
 
-#research .feature-grid .feature.feature-jwst-frontier .jwst-subsection-figure.epsindi-detection-figure {
-	max-width: min(100%, 41.65rem);
-	position: relative;
-}
-
-#research .feature-grid .feature.feature-jwst-frontier .jwst-subsection-figure.epsindi-detection-figure .figure-credit {
-	background: rgba(255, 255, 255, 0.82);
-	border-radius: 0.3rem;
-	bottom: 0.65rem;
-	color: #1f2f3d;
-	font-size: 0.78rem;
-	font-weight: 600;
-	padding: 0.2rem 0.45rem;
-	position: absolute;
-	right: 0.7rem;
-}
-
 #research .feature-grid .feature.feature-jwst-frontier .jwst-subsection-figure.wispit2-figure {
 	max-width: 20rem;
 	width: 82%;
@@ -2459,7 +2442,18 @@ a {
 	max-width: 44rem !important;
 }
 
-#research .feature-grid .feature.feature-jwst-frontier .jwst-subsection-figure.epsindi-detection-figure:not(.wispit2-figure),
+#research .epsindi-detection-figure {
+	grid-column: 1 / -1;
+	margin: 0 0 1.25rem;
+	max-width: 66rem;
+	width: 100%;
+}
+
+#research .epsindi-detection-figure img {
+	display: block;
+	width: 100%;
+}
+
 #research .feature-grid .feature.feature-jwst-frontier .jwst-subsection-figure.gliese229-miri-figure:not(.wispit2-figure),
 #research .feature-grid .feature.feature-kpic .section-figure.section-figure-kpic {
 	max-width: 40rem !important;
@@ -2575,7 +2569,6 @@ a {
 		max-width: 92ch;
 	}
 
-	#research .jwst-subsection.epsindi-subsection,
 	#research .jwst-subsection.gliese229-miri-subsection {
 		grid-template-columns: minmax(0, min(40rem, 46%)) minmax(0, 1fr);
 	}
