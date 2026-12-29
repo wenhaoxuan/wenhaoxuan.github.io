@@ -2445,13 +2445,17 @@ a {
 #research .epsindi-detection-figure {
 	grid-column: 1 / -1;
 	margin: 0 0 1.25rem;
-	max-width: 66rem;
+	max-width: 56rem;
 	width: 100%;
 }
 
 #research .epsindi-detection-figure img {
 	display: block;
 	width: 100%;
+}
+
+#research .measurement {
+	white-space: nowrap;
 }
 
 #research .feature-grid .feature.feature-jwst-frontier .jwst-subsection-figure.gliese229-miri-figure:not(.wispit2-figure),
