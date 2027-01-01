@@ -2426,6 +2426,10 @@ a {
 	width: 100%;
 }
 
+#research #hd-4113-ab .gaia-subsection-figure {
+	max-width: 38rem !important;
+}
+
 #research .hr8799-cartoon-wide img {
 	display: block;
 	max-height: none !important;
@@ -2609,6 +2613,10 @@ a {
 		display: grid;
 		grid-template-columns: minmax(0, min(32rem, 46%)) minmax(0, 1fr);
 		column-gap: var(--research-column-gap);
+	}
+
+	#research #hd-4113-ab {
+		grid-template-columns: minmax(0, min(38rem, 51%)) minmax(0, 1fr);
 	}
 
 	#research .feature-gaia .gaia-subsection > h5 {
